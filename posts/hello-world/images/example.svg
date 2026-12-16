@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" role="img" aria-labelledby="title">
+  <title id="title">本地图片示例</title>
+  <rect width="640" height="180" rx="8" fill="#edf2f1"/>
+  <circle cx="95" cy="82" r="30" fill="#91b2ad"/>
+  <path d="M30 150 L95 100 L145 130 L210 70 L300 150 Z" fill="#315d70" opacity=".75"/>
+  <text x="345" y="85" font-family="sans-serif" font-size="24" fill="#282b2e">本地图片示例</text>
+  <text x="345" y="120" font-family="sans-serif" font-size="16" fill="#676b6e">Local image</text>
+</svg>

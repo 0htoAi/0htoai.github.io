@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 252">
+  <defs>
+    <path id="shell" d="M100 8C58 8 20 77 12 146C5 204 39 244 100 244C161 244 195 204 188 146C180 77 142 8 100 8Z"/>
+    <clipPath id="clip"><use href="#shell"/></clipPath>
+    <pattern id="triangles" width="64" height="54" patternUnits="userSpaceOnUse" y="103"><path d="M0 0H64L32 54Z" fill="#6795b4"/></pattern>
+    <radialGradient id="shade" cx=".3" cy=".25" r=".8"><stop stop-color="#fffef8" stop-opacity=".62"/><stop offset=".6" stop-color="#fffef8" stop-opacity="0"/><stop offset="1" stop-color="#263d67" stop-opacity=".2"/></radialGradient>
+  </defs>
+  <use href="#shell" fill="#f1eddf"/>
+  <g clip-path="url(#clip)">
+    <path d="M0 103H200V260H0Z" fill="url(#triangles)"/>
+    <use href="#shell" fill="url(#shade)"/>
+    <ellipse cx="48" cy="71" rx="10" ry="30" transform="rotate(24 48 71)" fill="#fff" opacity=".28"/>
+  </g>
+  <use href="#shell" fill="none" stroke="#263d67" stroke-opacity=".2" stroke-width="1.5"/>
+</svg>
