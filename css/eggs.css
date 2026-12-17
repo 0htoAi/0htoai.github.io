@@ -11,6 +11,7 @@
 .egg-load-status:empty { display: none; }
 .egg-grid { display: grid; grid-template-columns: repeat(var(--egg-columns, 4), minmax(0, 1fr)); gap: 24px; list-style: none; margin: 20px 0 24px; padding: 0; }
 .egg-card { min-width: 0; text-align: center; }
+.egg-pin { display: inline-block; padding: 2px 6px; border-radius: 5px; background: var(--pale-yellow); color: #714918; font-size: 12px; line-height: 1.4; vertical-align: middle; white-space: nowrap; }
 .egg-article-link { display: block; color: var(--text); text-decoration: none; }
 .egg-visual { position: relative; isolation: isolate; display: flex; justify-content: center; align-items: flex-end; height: 215px; margin-bottom: 18px; padding-bottom: 7px; }
 .egg-visual::before { content: ""; position: absolute; z-index: -1; left: -12px; right: -12px; bottom: 0; height: 1px; background: #c7d7dc; }
