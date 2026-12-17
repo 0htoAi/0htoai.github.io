@@ -6,6 +6,7 @@
 .egg-control:focus-visible, .play-egg:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .egg-control:disabled { cursor: wait; opacity: .7; }
 .egg-start { background: var(--pale-yellow); border-color: #e8d992; }
+.egg-shelf-bar [data-egg-start] { display: none; } /* Temporarily hide the playground entry. */
 .egg-load-status { color: var(--muted); font-size: 14px; margin: 10px 0; }
 .egg-load-status:empty { display: none; }
 .egg-grid { display: grid; grid-template-columns: repeat(var(--egg-columns, 4), minmax(0, 1fr)); gap: 24px; list-style: none; margin: 20px 0 24px; padding: 0; }
