@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 252">
+  <defs>
+    <path id="shell" d="M100 8C58 8 20 77 12 146C5 204 39 244 100 244C161 244 195 204 188 146C180 77 142 8 100 8Z"/>
+    <clipPath id="clip"><use href="#shell"/></clipPath>
+    <radialGradient id="shade" cx=".3" cy=".25" r=".8"><stop stop-color="#fffef8" stop-opacity=".62"/><stop offset=".6" stop-color="#fffef8" stop-opacity="0"/><stop offset="1" stop-color="#263d67" stop-opacity=".2"/></radialGradient>
+  </defs>
+  <use href="#shell" fill="#f1eddf"/>
+  <g clip-path="url(#clip)">
+    <path d="M0 0H200V132C158 187 112 112 66 109C41 107 17 117 0 137Z" fill="#edc83c"/>
+    <use href="#shell" fill="url(#shade)"/>
+    <ellipse cx="48" cy="71" rx="10" ry="30" transform="rotate(24 48 71)" fill="#fff" opacity=".28"/>
+  </g>
+  <use href="#shell" fill="none" stroke="#263d67" stroke-opacity=".2" stroke-width="1.5"/>
+</svg>

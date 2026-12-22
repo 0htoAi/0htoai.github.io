@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>0htoAi的博客</title>
+		<link>https://0htoai.com/</link>
+		<description>Recent content on 0htoAi的博客</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<atom:link href="https://0htoai.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>关于我</title>
+				<link>https://0htoai.com/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://0htoai.com/about/</guid>
+				<description>&lt;p&gt;前 OIer。&lt;/p&gt;&#xA;&lt;p&gt;现 XCPCer。&lt;/p&gt;&#xA;&lt;p&gt;喜欢出题和讲课。&lt;/p&gt;&#xA;&lt;p&gt;联系方式：&lt;/p&gt;&#xA;&lt;p&gt;QQ：2030698892&lt;/p&gt;&#xA;&lt;p&gt;微信：_0htoAi。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.cnblogs.com/0htoAi&#34;&gt;我的博客园主页&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.luogu.com.cn/user/335366&#34;&gt;我的洛谷主页&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://codeforces.com/profile/0htoAi&#34;&gt;我的 Codeforces 主页&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>归档</title>
+				<link>https://0htoai.com/archives/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://0htoai.com/archives/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>搜索</title>
+				<link>https://0htoai.com/search/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://0htoai.com/search/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>友情链接</title>
+				<link>https://0htoai.com/links/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://0htoai.com/links/</guid>
+				<description>&lt;p&gt;暂时还没有友情链接。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
